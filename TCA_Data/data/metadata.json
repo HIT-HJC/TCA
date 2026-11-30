@@ -1,0 +1,19 @@
+{
+  "seed": 20260608,
+  "domains": {
+    "retail": {
+      "official_train_count": 74,
+      "train_rows": 66,
+      "dev_rows_from_train": 8,
+      "test_count_untouched": 40
+    },
+    "airline": {
+      "official_train_count": 30,
+      "train_rows": 26,
+      "dev_rows_from_train": 4,
+      "test_count_untouched": 20
+    }
+  },
+  "train_rows": 92,
+  "dev_rows": 12
+}
